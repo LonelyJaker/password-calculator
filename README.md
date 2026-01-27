@@ -2,7 +2,7 @@
 
 一个基于 Web 的动态密码计算工具，用于计算8155、8255系列的动态密码和工程模式密码。
 
-[![GitHub Pages](https://img.shields.io/badge/demo-online-brightgreen)](https://your-username.github.io/password-calculator)
+[![GitHub Pages](https://img.shields.io/badge/demo-online-brightgreen)]( https://lonelyjaker.github.io/password-calculator)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ## ✨ 功能特性
@@ -20,13 +20,13 @@
 
 ### 在线使用
 
-直接访问：[https://your-username.github.io/password-calculator](https://your-username.github.io/password-calculator)
+直接访问：[ https://lonelyjaker.github.io/password-calculator]( https://lonelyjaker.github.io/password-calculator)
 
 ### 本地使用
 
 1. **克隆仓库**
    ```bash
-   git clone https://github.com/your-username/password-calculator.git
+   git clone https://github.com/lonelyjaker/password-calculator.git
    cd password-calculator
    ```
 
@@ -156,7 +156,7 @@ const dateStates = {
    - 保存后等待自动部署
 
 3. **访问您的网站**
-   - URL: `https://your-username.github.io/password-calculator`
+   - URL: `https://lonelyjaker.github.io/password-calculator`
 
 ## 📝 更新日志
 
@@ -181,7 +181,7 @@ const dateStates = {
 ## 📞 联系方式
 
 如有问题或建议，请：
-- 提交 [Issue](https://github.com/your-username/password-calculator/issues)
+- 提交 [Issue](https://github.com/lonelyjaker/password-calculator/issues)
 - 发送邮件至：your-email@example.com
 
 ---
