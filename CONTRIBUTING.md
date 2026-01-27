@@ -24,7 +24,7 @@
 
 在报告 Bug 之前，请：
 
-1. 检查 [Issues](https://github.com/your-username/password-calculator/issues) 确认问题尚未被报告
+1. 检查 [Issues](https://github.com/lonelyjaker/password-calculator/issues) 确认问题尚未被报告
 2. 确定问题可以稳定复现
 
 提交 Bug 报告时，请包含：
@@ -101,7 +101,7 @@
 
 2. **克隆您的 Fork**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/password-calculator.git
+   git clone https://github.com/lonelyjaker/password-calculator.git
    cd password-calculator
    ```
 
@@ -258,7 +258,7 @@ Issues 和 PRs 可能有以下标签：
 如有任何问题：
 
 - 查看 [README.md](README.md)
-- 搜索现有的 [Issues](https://github.com/your-username/password-calculator/issues)
+- 搜索现有的 [Issues](https://github.com/lonelyjaker/password-calculator/issues)
 - 创建新的 Issue 提问
 
 ## 📜 许可证
