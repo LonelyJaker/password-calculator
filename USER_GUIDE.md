@@ -18,7 +18,7 @@
 ## 🚀 快速开始
 
 ### 第一步：打开页面
-- **在线访问**：https://your-username.github.io/password-calculator
+- **在线访问**：https://lonelyjaker.github.io/password-calculator
 - **本地使用**：在浏览器中打开 `index.html` 文件
 
 ### 第二步：设置SOP时间
@@ -327,8 +327,8 @@ SOP时间：20250930
 如有疑问：
 
 - 📖 查看 [README.md](../README.md)
-- 🐛 提交 [Issue](https://github.com/your-username/password-calculator/issues)
-- 💬 参与 [Discussions](https://github.com/your-username/password-calculator/discussions)
+- 🐛 提交 [Issue](https://github.com/lonelyjaker/password-calculator/issues)
+- 💬 参与 [Discussions](https://github.com/lonelyjaker/password-calculator/discussions)
 
 ---
 

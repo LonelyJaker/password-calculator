@@ -11,7 +11,7 @@
 **直接访问网站，无需安装！**
 
 ```
-https://your-username.github.io/password-calculator
+https://lonelyjaker.github.io/password-calculator
 ```
 
 ✅ 优点：
@@ -28,7 +28,7 @@ https://your-username.github.io/password-calculator
 #### 步骤 1：下载项目
 ```bash
 # 方法1：使用 Git
-git clone https://github.com/your-username/password-calculator.git
+git clone https://github.com/lonelyjaker/password-calculator.git
 
 # 方法2：下载 ZIP
 # 访问 GitHub 仓库，点击 "Code" → "Download ZIP"
@@ -209,7 +209,7 @@ https://your-domain.com/password-calculator/index.html
 ## 📞 需要帮助？
 
 - 📖 查看 [README.md](../README.md)
-- 💬 提交 [Issue](https://github.com/your-username/password-calculator/issues)
+- 💬 提交 [Issue](https://github.com/lonelyjaker/password-calculator/issues)
 - 📧 发送邮件：your-email@example.com
 
 ---
@@ -218,7 +218,7 @@ https://your-domain.com/password-calculator/index.html
 
 现在您已经了解如何使用密码计算器，马上试试吧！
 
-👉 [立即开始](https://your-username.github.io/password-calculator)
+👉 [立即开始](https://lonelyjaker.github.io/password-calculator)
 
 ---
 

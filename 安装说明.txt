@@ -53,7 +53,7 @@
   2. 将所有文件推送到仓库
   3. 在仓库 Settings → Pages 中启用 GitHub Pages
   4. 选择 main 分支和 / (root) 目录
-  5. 访问 https://your-username.github.io/password-calculator
+  5. 访问 https://your-lonelyjaker.github.io/password-calculator
 
 方式3: 服务器部署
   1. 将文件上传到您的 Web 服务器
@@ -84,8 +84,8 @@
 1. index.html 需要从您原有的文档中复制
 2. history版本/ 文件夹中的 HTML 文件需要从原文档复制
 3. 请替换 README.md 和其他文档中的以下占位符：
-   - your-username → 您的 GitHub 用户名
-   - your-email@example.com → 您的邮箱地址
+   - lonelyjaker → 您的 GitHub 用户名
+   - lonelyjaker@163.com → 您的邮箱地址
    - your-domain.com → 您的域名（如果有）
 
 ─────────────────────────────────────────────────────────────

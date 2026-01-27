@@ -262,7 +262,7 @@ index.html (核心)
 
 如有疑问：
 - 📖 查看 [README.md](README.md)
-- 🐛 提交 [Issue](https://github.com/your-username/password-calculator/issues)
+- 🐛 提交 [Issue](https://github.com/lonelyjaker/password-calculator/issues)
 
 ---
 
